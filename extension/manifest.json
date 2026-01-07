@@ -1,0 +1,32 @@
+{
+    "manifest_version": 3,
+    "name": "ColdHook AI - LinkedIn Hook Generator",
+    "version": "1.0",
+    "description": "Generate high-converting cold email hooks directly on LinkedIn profiles.",
+    "permissions": [
+        "activeTab",
+        "scripting"
+    ],
+    "host_permissions": [
+        "https://www.linkedin.com/*",
+        "http://localhost:3000/*"
+    ],
+    "action": {
+        "default_popup": "popup.html",
+        "default_icon": {
+            "16": "icon.png",
+            "48": "icon.png",
+            "128": "icon.png"
+        }
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "https://www.linkedin.com/in/*"
+            ],
+            "js": [
+                "content.js"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { width: 350px; padding: 16px; font-family: 'Inter', sans-serif; background: #fff; }
+    h1 { font-size: 18px; color: #1a1a1a; margin-bottom: 12px; }
+    button {
+      width: 100%;
+      background: #2563eb;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+      margin-bottom: 12px;
+    }
+    button:hover { background: #1d4ed8; }
+    button:disabled { background: #93c5fd; cursor: wait; }
+    #hooks { display: flex; flex-direction: column; gap: 8px; }
+    .hook-card {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      padding: 10px;
+      border-radius: 6px;
+      font-size: 14px;
+      color: #334155;
+      cursor: pointer;
+    }
+    .hook-card:hover { border-color: #2563eb; }
+    .error { color: #dc2626; font-size: 12px; background: #fef2f2; padding: 8px; border-radius: 4px; display: none; }
+  </style>
+</head>
+<body>
+  <h1>⚡ ColdHook AI</h1>
+  <div id="error" class="error"></div>
+  <button id="generateBtn">Read Profile & Generate</button>
+  <div id="hooks"></div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
