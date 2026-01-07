@@ -35,8 +35,8 @@ document.getElementById('generateBtn').addEventListener('click', async () => {
 
         console.log("Scraped data:", result);
 
-        // 3. Send to OUR Local Next.js Backend
-        const response = await fetch('http://localhost:3000/api/generate', {
+        // 3. Send to OUR Live Backend
+        const response = await fetch('https://coldhookai910.vercel.app/api/generate', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({
